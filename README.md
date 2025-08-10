@@ -10,6 +10,10 @@ This project is a comprehensive sports management platform built using three mai
 
 The **8x-sports-project** integrates multiple technologies to deliver a robust sports management solution. The architecture is modular, separating concerns across different repositories for scalability and maintainability.
 
+### Demo Video
+
+[![Watch the demo video](https://img.youtube.com/vi/v8byKVzLJOM/maxresdefault.jpg)](https://youtu.be/v8byKVzLJOM)
+
 ### Components
 
 1. **[Server-backend](https://github.com/Devam0311/Server-backend)**

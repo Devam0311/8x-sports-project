@@ -17,7 +17,7 @@ The **8x-sports-project** integrates multiple technologies to deliver a robust s
 ### Components
 
 1. **[Server-backend](https://github.com/Devam0311/Server-backend)**
-   - Implements the main REST API.
+   - Implements the main in NODE JS.
    - Handles authentication, user management, and core business logic.
    - Connects to the database and manages data flow between frontend and backend.
 
